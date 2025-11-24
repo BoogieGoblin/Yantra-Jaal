@@ -1,0 +1,9 @@
+<linker>
+    <assembly fullname="Assembly-CSharp">
+        <type fullname="PadLockPassword" preserve="all"/>
+        <type fullname="OldChest" preserve="all"/>
+	<type fullname="PadLockEmissionColor" preserve="all"/>
+	<type fullname="MoveRuller" preserve="all"/>
+	<type fullname="TimeBlinking" preserve="all"/>
+    </assembly>
+</linker>
